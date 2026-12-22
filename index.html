@@ -1,64 +1,112 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TIKO: Rhythm Run</title>
-<meta name="description" content="TIKO: Rhythm Run is a one-tap rhythm runner for Android with 300 levels, Endless mode and levels built from your own songs.">
-<meta property="og:title" content="TIKO: Rhythm Run">
-<meta property="og:description" content="Tap to the beat across 300 levels, chase records in Endless mode and play your own songs.">
-<meta property="og:image" content="feature.jpg">
-<link rel="icon" href="icon.png">
-<style>
-  :root { --bg: #0f2a2e; --panel: #17393e; --text: #f4efe2; --muted: #b9c9c5; --accent: #f2b544; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 18px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 48px; }
-  .hero { display: block; width: 100%; height: auto; border-radius: 16px; }
-  h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 32px 0 12px; }
-  h2 { font-size: 26px; margin: 48px 0 12px; }
-  p { max-width: 62ch; margin: 0 0 16px; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; }
-  .actions a { padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; border: 2px solid var(--accent); color: var(--accent); }
-  .actions a.main { background: var(--accent); color: #2a1c00; }
-  a { color: var(--accent); }
-  a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
-  ul { padding-left: 22px; max-width: 62ch; }
-  li { margin-bottom: 8px; }
-  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-  .shots img { display: block; width: 100%; height: auto; border-radius: 12px; }
-  footer { border-top: 1px solid var(--panel); margin-top: 48px; padding-top: 20px; color: var(--muted); font-size: 16px; }
-</style>
+<title>Devecioğlu: games you play to the beat</title>
+<meta name="description" content="Devecioğlu is an independent game developer from Türkiye and the maker of TIKO: Rhythm Run, a free one-tap rhythm runner for Android.">
+<link rel="canonical" href="https://hamit3131.github.io/">
+<link rel="alternate" hreflang="en" href="https://hamit3131.github.io/">
+<link rel="alternate" hreflang="tr" href="https://hamit3131.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://hamit3131.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Devecioğlu: games you play to the beat">
+<meta property="og:description" content="Devecioğlu is an independent game developer from Türkiye and the maker of TIKO: Rhythm Run, a free one-tap rhythm runner for Android.">
+<meta property="og:url" content="https://hamit3131.github.io/">
+<meta property="og:image" content="https://hamit3131.github.io/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c2329">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
-<main>
-  <img class="hero" src="feature.jpg" alt="TIKO: Rhythm Run artwork" width="1024" height="500">
-  <h1>TIKO: Rhythm Run</h1>
-  <p>Guide a little wind-up robot through a world that moves to the music. One tap to jump, and every jump follows the beat.</p>
-  <div class="actions">
-    <a class="main" href="https://play.google.com/store/apps/details?id=com.tiko.ritimkosusu">Get it on Google Play</a>
-    <a href="https://youtu.be/RZtsW4KNUNE">Watch the trailer</a>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="Devecioğlu, home"><svg class="gear" viewBox="-50 -50 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M35.4 -6.7L47.7 -5.1L47.7 5.1L35.4 6.7L32.6 15.3L41.6 23.9L35.6 32.2L24.6 26.2L17.3 31.5L19.6 43.8L9.9 47.0L4.5 35.7L-4.5 35.7L-9.9 47.0L-19.6 43.8L-17.3 31.5L-24.6 26.2L-35.6 32.2L-41.6 23.9L-32.6 15.3L-35.4 6.7L-47.7 5.1L-47.7 -5.1L-35.4 -6.7L-32.6 -15.3L-41.6 -23.9L-35.6 -32.2L-24.6 -26.2L-17.3 -31.5L-19.6 -43.8L-9.9 -47.0L-4.5 -35.7L4.5 -35.7L9.9 -47.0L19.6 -43.8L17.3 -31.5L24.6 -26.2L35.6 -32.2L41.6 -23.9L32.6 -15.3ZM15 0A15 15 0 1 0 -15 0A15 15 0 1 0 15 0Z"/></svg><span>Devecioğlu</span></a>
+  <nav aria-label="Main">
+    <a href="#games">Games</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#contact">Contact</a>
+    <span class="lang" role="group" aria-label="Language"><span aria-current="true">EN</span><a href="/tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></span>
+  </nav>
+</div></header>
 
-  <h2>What's in the game</h2>
-  <ul>
-    <li>300 levels, with boss stages along the way</li>
-    <li>Endless mode with a global leaderboard</li>
-    <li>Levels built from the beat of your own music files</li>
-    <li>Available in 7 languages</li>
-  </ul>
+<main id="main">
+  <section class="hero">
+    <div class="gears" aria-hidden="true"><svg class="gear" viewBox="-50 -50 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M35.4 -6.7L47.7 -5.1L47.7 5.1L35.4 6.7L32.6 15.3L41.6 23.9L35.6 32.2L24.6 26.2L17.3 31.5L19.6 43.8L9.9 47.0L4.5 35.7L-4.5 35.7L-9.9 47.0L-19.6 43.8L-17.3 31.5L-24.6 26.2L-35.6 32.2L-41.6 23.9L-32.6 15.3L-35.4 6.7L-47.7 5.1L-47.7 -5.1L-35.4 -6.7L-32.6 -15.3L-41.6 -23.9L-35.6 -32.2L-24.6 -26.2L-17.3 -31.5L-19.6 -43.8L-9.9 -47.0L-4.5 -35.7L4.5 -35.7L9.9 -47.0L19.6 -43.8L17.3 -31.5L24.6 -26.2L35.6 -32.2L41.6 -23.9L32.6 -15.3ZM15 0A15 15 0 1 0 -15 0A15 15 0 1 0 15 0Z"/></svg><svg class="gear" viewBox="-50 -50 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M35.4 -6.7L47.7 -5.1L47.7 5.1L35.4 6.7L32.6 15.3L41.6 23.9L35.6 32.2L24.6 26.2L17.3 31.5L19.6 43.8L9.9 47.0L4.5 35.7L-4.5 35.7L-9.9 47.0L-19.6 43.8L-17.3 31.5L-24.6 26.2L-35.6 32.2L-41.6 23.9L-32.6 15.3L-35.4 6.7L-47.7 5.1L-47.7 -5.1L-35.4 -6.7L-32.6 -15.3L-41.6 -23.9L-35.6 -32.2L-24.6 -26.2L-17.3 -31.5L-19.6 -43.8L-9.9 -47.0L-4.5 -35.7L4.5 -35.7L9.9 -47.0L19.6 -43.8L17.3 -31.5L24.6 -26.2L35.6 -32.2L41.6 -23.9L32.6 -15.3ZM15 0A15 15 0 1 0 -15 0A15 15 0 1 0 15 0Z"/></svg><svg class="gear" viewBox="-50 -50 100 100" aria-hidden="true"><path fill-rule="evenodd" d="M35.4 -6.7L47.7 -5.1L47.7 5.1L35.4 6.7L32.6 15.3L41.6 23.9L35.6 32.2L24.6 26.2L17.3 31.5L19.6 43.8L9.9 47.0L4.5 35.7L-4.5 35.7L-9.9 47.0L-19.6 43.8L-17.3 31.5L-24.6 26.2L-35.6 32.2L-41.6 23.9L-32.6 15.3L-35.4 6.7L-47.7 5.1L-47.7 -5.1L-35.4 -6.7L-32.6 -15.3L-41.6 -23.9L-35.6 -32.2L-24.6 -26.2L-17.3 -31.5L-19.6 -43.8L-9.9 -47.0L-4.5 -35.7L4.5 -35.7L9.9 -47.0L19.6 -43.8L17.3 -31.5L24.6 -26.2L35.6 -32.2L41.6 -23.9L32.6 -15.3ZM15 0A15 15 0 1 0 -15 0A15 15 0 1 0 15 0Z"/></svg></div>
+    <div class="wrap">
+      <h1 class="sr">Devecioğlu</h1>
+      <div class="stage" aria-hidden="true">
+        <div class="word"><button type="button" class="key" tabindex="-1" data-k="D">D</button><button type="button" class="key" tabindex="-1" data-k="E">E</button><button type="button" class="key" tabindex="-1" data-k="V">V</button><button type="button" class="key" tabindex="-1" data-k="E">E</button><button type="button" class="key" tabindex="-1" data-k="C">C</button><button type="button" class="key" tabindex="-1" data-k="İ">İ</button><button type="button" class="key" tabindex="-1" data-k="O">O</button><button type="button" class="key" tabindex="-1" data-k="Ğ">Ğ</button><button type="button" class="key" tabindex="-1" data-k="L">L</button><button type="button" class="key" tabindex="-1" data-k="U">U</button></div>
+        <img class="bot" src="/assets/robot.png" width="194" height="218" alt="">
+      </div>
+      <p class="hint" aria-hidden="true">Tap a letter to play a note</p>
+      <div class="intro">
+        <p class="statement">Games you play to the beat.</p>
+        <div><p>Devecioğlu is an independent game developer from Türkiye. The first game is TIKO, a wind-up robot that never misses a beat. That part is up to you.</p><a class="more" href="#games">Meet TIKO</a></div>
+      </div>
+    </div>
+  </section>
 
-  <h2>Screenshots</h2>
-  <div class="shots">
-    <img src="shot1.jpg" alt="TIKO screenshot 1" loading="lazy">
-    <img src="shot2.jpg" alt="TIKO screenshot 2" loading="lazy">
-    <img src="shot3.jpg" alt="TIKO screenshot 3" loading="lazy">
-    <img src="shot4.jpg" alt="TIKO screenshot 4" loading="lazy">
-  </div>
+  <section id="games"><div class="wrap">
+    <h2>Games</h2>
+    <article>
+      <div class="game">
+        <h3 class="logo"><img src="/assets/tiko-logo.webp" width="900" height="418" alt="TIKO: Rhythm Run"></h3>
+        <div class="about">
+          <p class="lede">Guide a little wind-up robot through a world that moves to the music. One tap to jump, and every jump follows the beat.</p>
+          <p>The rules keep changing as the music speeds up: you run, fly, flip gravity and zigzag through 15 worlds. When you have had enough of levels, see how far you get in Endless mode, or pick a song from your phone and play a level built from its beat.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.tiko.ritimkosusu&amp;hl=en" rel="noopener">Get it on Google Play</a>
+        </div>
+        <dl>
+          <div><dt>Genre</dt><dd>Rhythm runner</dd></div>
+          <div><dt>Platform</dt><dd>Android</dd></div>
+          <div><dt>Levels</dt><dd>300, with boss stages</dd></div>
+          <div><dt>Modes</dt><dd>Levels, Endless, Your Music</dd></div>
+          <div><dt>Languages</dt><dd>7</dd></div>
+          <div><dt>Price</dt><dd>Free, with ads</dd></div>
+        </dl>
+      </div>
+      <div class="strip" role="region" tabindex="0" aria-label="Screenshots">
+        <ul>
+          <li><img src="/assets/en-1.webp" width="1280" height="720" loading="lazy" alt="Running over spikes to the beat"></li>
+          <li><img src="/assets/en-2.webp" width="1280" height="720" loading="lazy" alt="Flying through a purple world"></li>
+          <li><img src="/assets/en-4.webp" width="1280" height="720" loading="lazy" alt="Choosing one of your own songs"></li>
+          <li><img src="/assets/en-5.webp" width="1280" height="720" loading="lazy" alt="The Endless mode result screen"></li>
+          <li><img src="/assets/en-6.webp" width="1280" height="720" loading="lazy" alt="The level map"></li>
+          <li><img src="/assets/en-8.webp" width="1280" height="720" loading="lazy" alt="A boss level"></li>
+        </ul>
+      </div>
+      <h3 class="watch">Watch</h3>
+      <div class="videos">
+        <a class="trailer" href="https://youtu.be/RZtsW4KNUNE" rel="noopener"><img src="/assets/trailer.webp" width="960" height="540" loading="lazy" alt=""><span class="play" aria-hidden="true"></span><span class="cap"><b>Official trailer</b> 43 seconds</span></a>
+        <ul class="shorts">
+          <li><a href="https://youtube.com/shorts/xU3dbWCv3HU" rel="noopener"><b lang="en">Level 1 vs Level 300</b><span>Short, 25 seconds</span></a></li>
+          <li><a href="https://youtube.com/shorts/BKWBGzt3BZI" rel="noopener"><b lang="en">One button. How hard can it be?</b><span>Short, 26 seconds</span></a></li>
+        </ul>
+      </div>
+    </article>
+  </div></section>
 
-  <footer>
-    <a href="https://docs.google.com/document/d/e/2PACX-1vREV6mD0uBf8yMKkYKQq7ES27N8NJ__9F69twAoTo2YLTsntrIwMwoyC6TJsu_H3mr66orhXK7gaerI/pub">Privacy policy</a>
-  </footer>
+  <section id="privacy"><div class="wrap">
+    <h2>What TIKO does with your data</h2>
+    <div class="cols">
+        <div><h3>Playing needs no sign-up</h3><p>You can start right away. An account is optional: it keeps your progress when you change phones and puts your username on the leaderboard.</p></div>
+        <div><h3>Your songs stay on your phone</h3><p>Your Music mode reads a song only to build a level from it. The file is never uploaded.</p></div>
+        <div><h3>Ads pay for the game</h3><p>Ads come from Google AdMob, and Google Analytics counts how levels are played. In Europe, the UK and Switzerland the game asks for your consent first.</p></div>
+    </div>
+    <a class="more" href="https://docs.google.com/document/d/e/2PACX-1vREV6mD0uBf8yMKkYKQq7ES27N8NJ__9F69twAoTo2YLTsntrIwMwoyC6TJsu_H3mr66orhXK7gaerI/pub" rel="noopener">Read the full privacy policy</a>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <h2>Contact</h2>
+    <p>Found a bug, stuck on a level, or want your data deleted? Write to this address.</p>
+    <a class="mail" href="mailto:deveciogluhamit7@gmail.com">deveciogluhamit7<wbr>@gmail.com</a>
+  </div></section>
 </main>
+
+<footer><div class="wrap"><span>© 2026 Devecioğlu</span><span>This site uses no cookies and no analytics.</span></div></footer>
 </body>
 </html>
